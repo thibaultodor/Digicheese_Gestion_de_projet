@@ -24,3 +24,8 @@ Ce dépôt centralise l’ensemble des livrables liés à la gestion du projet D
 Julien MILHAU VILLAR<br>
 Victor ODIN<br>
 Thibault ODOR<br>
+
+## Liens
+
+[JIRA](https://diginamic-formation-team-hq3hsbxk.atlassian.net/jira/software/projects/DC/boards/36/timeline?assignee=712020%3Ab91fb65b-049b-4d75-ac3c-df65511194c6&atlOrigin=eyJpIjoiZTdhNzkyYmMwODJiNDRmMGJjNWY5MzQwM2M3NTdlZDQiLCJwIjoiaiJ9)
+[Confluence](https://diginamic-formation-team-hq3hsbxk.atlassian.net/wiki/x/GYIO)
