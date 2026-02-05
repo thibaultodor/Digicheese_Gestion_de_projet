@@ -1,1 +1,1 @@
-# Digicheese_Gestion_de_projet
+# Digicheese - Gestion de projet
